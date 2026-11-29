@@ -155,3 +155,16 @@ Checks file existence, placeholder leakage, rating component columns, output row
 | Penalties correct | 5 |
 
 Multipliers: R32 x1, R16 x2, QF x4, SF x8, 3rd place x8, Final x16.
+
+## Licence
+
+The original source code in this repository (`src/`) is released under the [MIT License](LICENSE).
+
+The MIT License does **not** cover the files under `data/`. They contain, or are derived from, third-party sources, which keep their own terms:
+
+- FIFA/Coca-Cola Men's World Ranking ([fifa.com](https://www.fifa.com/fifa-world-ranking))
+- World Football Elo Ratings ([eloratings.net](https://www.eloratings.net/))
+- International results from [martj42/international-football-results](https://github.com/martj42/international-football-results)
+- Official tournament fixtures and bracket structure published by FIFA
+
+Some files, such as `data/manual_overrides.csv` and `data/external/team_*.csv`, may be partly or wholly hand-made. They are excluded as a precaution until their provenance is documented.

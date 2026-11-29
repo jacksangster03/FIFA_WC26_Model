@@ -1,9 +1,10 @@
 from pathlib import Path
 import shutil
+
 import kagglehub
 
-PROJECT_ROOT = Path("/Users/jack/FIFA_WC26_Model")
-EXTERNAL_DIR = PROJECT_ROOT / "data" / "external"
+from src.config import EXTERNAL_DIR
+
 RAW_DIR = EXTERNAL_DIR / "international_results_raw"
 
 EXTERNAL_DIR.mkdir(parents=True, exist_ok=True)
